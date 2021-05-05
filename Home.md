@@ -10,14 +10,14 @@ Welcome to the h-appy-server-clone wiki!
 
 Theme:
 
-- Menu
-- Nibble main dessert (activity size / nature)
-- Al fresco or indoor activities
+- Menu theme - size of activity categorised by course (nibble / main ...)
+- further categorised by type of activity
 
 Purpose:
 
-- Find interesting things to do (indoor + outdoor)
+- Find interesting things to do
 - Improve mental health
+- Avoid defaulting to unhealthy or unproductive uses of time
 
 Interactions:
 
@@ -33,21 +33,17 @@ Interactions:
 - Stretch goal - show relevant results for suggested activity e.g. movie listings
 - Run / walk generation API
 - Accessibility score for each activity
-- Activities:
-  - stored in our backend DB
-  - Wild card / catch of the day - From [Bored API](https://www.boredapi.com/documentation#endpoints-key)
+- Activities stored in our backend DB
 
 Platform
-
-- Mobile
+- Mobile: iOS + Android
 
 Tools
 
 - React Native
-- Node
+- Node.js
 - Express
-- MongoDB
-- MERN!
+- MongoDB Atlas
 
 MVP
 
@@ -61,22 +57,43 @@ To do
 
 ## User Stories
 
-- Core Functionality
-- As a bored person, so that I can be not bored, I want to see stuff I could do that I like doing
-- As a person trying to hold off the start of the workday, so that I can do something to wake my brain up and prepare myself for the day, I want to see quick activities that are fun but short (i.e. appetisers)
-- As a person facing down a weekend of existential dread, so that I can avoid facing the black void, I want to see activities that are fun but quite long (i.e. mains or banquets or specials)
-- As a person wanting to treat myself, I want to see fun & indulgent activities (i.e. deserts)
-- As a person trying to while away an evening, I want to see fun but medium sized activities (i.e. mains)
-- As a user, So that I can better understand what the titles mean, I want to add descriptions to each menu item
-- As a user, So that i can see what preparation an activity would involve, I want to add notes (i.e. “ingredients”) to each activity
-- As an indecisive person, so that i can organize my menu easily, I want to be able to move an activity from one heading to another
+### MVP
+```
+As a user,
+I want to see a list of activities,
+So that I find an activity to do.
 
-Suggestions
-As a bored person who feels uninspired, so that I can add more stuff to my menu, I want to see suggestions for stuff I could do but probably won’t
-As a person who lacks imagination, so that I can fill out my menu, I want to see what other people have put on their menus
-As a mild narcissist, so that I don’t accidentally reveal my personality flaws to the world, I want to make certain items private
-As a man of taste and culture, so that I can peruse only the finest of options, I want to rate other people’s menu items
-As a regular person, for my own mental wellbeing, I don’t want to see other people’s rating of my items unless I specifically look for them
+As a user,
+I want the activities to be organised by size,
+so that I can choose an activity suitable for the time I have spare.
+```
+
+### Additional features
+```
+As a user, 
+I want to see a dessert category for indulgent activities
+so that I can treat myself.
+
+As a user,
+I want each activity to have a description,
+So that I can better understand an activity. 
+
+As a user,
+I want the app to have a slick UI,
+So that it is easy and enjoyable to use.
+
+As a user,
+I want to be able to search for activities
+So that I can quickly find an activity without looking through the entire list.
+
+As a user,
+I want to be able to filter my search by category cost and accessibility,
+So that I can find activities that suit my specific needs.
+
+As a user,
+I want to be able to add activities to my favourites,
+So that I can save activities I'd like to do later.
+```
 
 ## Workflow:
 
@@ -87,9 +104,8 @@ As a regular person, for my own mental wellbeing, I don’t want to see other pe
 - Linting - Prettier
 - Set up CI - Circle or travis
 - Stretch goal - Deploy to heroku
-- Testing - TDD!!!!! BDD
-- Cypress - like capybara for react
-- Choose a testing framework (Jest maybe?)
+- Testing - TDD & BDD
+- Choose a testing framework (Jest & Mocha)
 - Documentation - Readme, Wiki to document learning
 - Choose a Scrum-Master every day - responsible for driving the meetings forward
 
@@ -102,15 +118,15 @@ As a regular person, for my own mental wellbeing, I don’t want to see other pe
 ## Daily Schedule
 
 - 9:30 - Stand ups
-- 9:45 - get cracking!
-- 9:45 - 13:00 morning sesh
-- 14:00 - 17:00 afternoon sesh
+- 9:45 - Go time!
+- 9:45 - 13:00 morning pairing sessions
+- 14:00 - 17:00 afternoon pairing sessions 
 - 17:00 - Retro
 
 ## Project Schedule
 
 - 8 Days until Demo day
 - 6 Days to make features
-- Wedensday next week - feature freeze, refactoring
+- Wednesday next week - feature freeze, refactoring
 - Thursday next week demo practice
 - Friday next week - demo day
